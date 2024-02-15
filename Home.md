@@ -1,0 +1,2 @@
+![](C:\Users\tiwar\OneDrive\Pictures\Screenshots\Screenshot 2024-02-14 223828.png)Welcome to the Amazon-clone wiki!
+![](C:\Users\tiwar\OneDrive\Pictures\Screenshots\Screenshot 2024-02-12 152945.png)![]("C:\Users\tiwar\OneDrive\Pictures\Screenshots\Screenshot 2024-02-12 224557.png")
